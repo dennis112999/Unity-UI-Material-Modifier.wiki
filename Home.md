@@ -13,6 +13,8 @@
 ✅ **Inspector Customization** (Easy parameter control)  
 ✅ **Supports URP & Built-in Render Pipeline**
 
+---
+
 [📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%8C-Installation) | 
 [🚀 Getting Started](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%9A%80-Getting-Started) | 
 [📌 Shader Property Support](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%8C-Shader-Property-Support) | 
