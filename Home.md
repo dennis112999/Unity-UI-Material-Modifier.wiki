@@ -14,5 +14,5 @@
 ✅ **Supports URP & Built-in Render Pipeline**
 
 [📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%8C-Installation) | 
-[🚀 Getting Started](https://github.com/yourusername/Unity-UI-Material-Modifier/wiki/Getting-Started) | 
+[🚀 Getting Started](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%9A%80-Getting-Started) | 
 [🛠 API Reference](https://github.com/yourusername/Unity-UI-Material-Modifier/wiki/API-Reference)
