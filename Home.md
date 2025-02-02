@@ -1,1 +1,18 @@
-Welcome to the Unity-UI-Material-Modifier wiki!
+# 🎨 Unity UI Material Modifier
+
+![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)
+![Unity](https://img.shields.io/badge/Unity-2021.3%2B-orange)
+
+**Unity UI Material Modifier** allows developers to **dynamically modify UI materials** without changing shaders directly.
+
+---
+
+## 📌 Features
+✅ **Modify UI Shader Properties** (Color, Float, Int, Vector4)  
+✅ **Automatic Material Instancing** (Prevents material sharing issues)  
+✅ **Inspector Customization** (Easy parameter control)  
+✅ **Supports URP & Built-in Render Pipeline**
+
+[📦 Installation](https://github.com/yourusername/Unity-UI-Material-Modifier/wiki/Installation) | 
+[🚀 Getting Started](https://github.com/yourusername/Unity-UI-Material-Modifier/wiki/Getting-Started) | 
+[🛠 API Reference](https://github.com/yourusername/Unity-UI-Material-Modifier/wiki/API-Reference)
