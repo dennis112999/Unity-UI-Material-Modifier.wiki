@@ -27,6 +27,7 @@ customUI.SetColor("_Color", Color.red);
 ## **⚠️ Shader Property Not Found Warning**
 ### **🔹 Why Does This Happen?**
 If you enter a **property name that does not exist in the shader**, you will see a **yellow warning in the Inspector**:
+
 Shader does not have property 'aaa'
 
 ![image](https://github.com/user-attachments/assets/4bbbbbbd-2d41-4c71-83ce-cb9aed2b16b9)
