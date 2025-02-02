@@ -27,6 +27,6 @@ customUI.SetColor("_Color", Color.red);
 
 ---
 
-[📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%8C-Installation) | 
+[📦 Installation](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%A6-Installation) | 
 [📌 Shader Property Support](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%93%8C-Shader-Property-Support) | 
 [🛠 API Reference](https://github.com/dennis112999/Unity-UI-Material-Modifier/wiki/%F0%9F%9B%A0-API-Reference)
