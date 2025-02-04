@@ -1,10 +1,10 @@
 # 📦 Installation Guide
 
 ## **1️⃣ Install via GitHub Releases**
-You can download the latest Unity package (`.unitypackage`) from the [GitHub Releases](https://github.com/yourusername/Unity-UI-Material-Modifier/releases).
+You can download the latest Unity package (`.unitypackage`) from the [GitHub Releases](https://github.com/dennis112999/Unity-UI-Material-Modifier/releases).
 
 ### **📥 Steps**
-1. **Go to the [Releases Page](https://github.com/yourusername/Unity-UI-Material-Modifier/releases)**
+1. **Go to the [Releases Page](https://github.com/dennis112999/Unity-UI-Material-Modifier/releases)**
 2. **Download the latest `.unitypackage` file**
 3. **Import the package into Unity**
    - Open Unity and go to `Assets > Import Package > Custom Package`
